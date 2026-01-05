@@ -14,7 +14,7 @@ const FAQSection: FC = () => {
     >
       <Container>
         <SectionTitle
-          className="text-gray-400 dark:text-gray-300"
+          className="text-gray-800 dark:text-gray-800"
           title={t('faq.title')}
         />
 
