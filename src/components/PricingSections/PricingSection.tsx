@@ -19,7 +19,7 @@ const PricingSection: FC = () => {
     >
       <Container>
         <SectionTitle
-          className="text-gray-400 dark:text-gray-400"
+          className="text-gray-800 dark:text-gray-800"
           title={t('pricing.title')}
           subtitle={t('pricing.subtitle')}
         />
@@ -72,7 +72,7 @@ const PricingSection: FC = () => {
             )
           })}
         </div>
-        <p className="mt-6 text-center text-sm text-gray-400">
+        <p className="mt-6 text-center text-base text-gray-900">
           {t('pricing.note')}
         </p>
       </Container>

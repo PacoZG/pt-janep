@@ -18,7 +18,11 @@ export const LanguageModel = (): LanguageModelReturn => {
   const [usersLanguage, setUsersLanguage] = useState<string>('en')
 
   useEffect(() => {
-    const storedLanguage = getLanguage() // From localStorage
+    let storedLanguage = getLanguage() // From localStorage
+    // Only allow 'en' or 'fi' as valid languages
+    if (storedLanguage !== 'en' && storedLanguage !== 'fi') {
+      storedLanguage = null
+    }
     let effectiveLanguage: string
 
     if (storedLanguage) {
@@ -27,9 +31,7 @@ export const LanguageModel = (): LanguageModelReturn => {
       const defaultBrowserLanguage: string =
         navigator.language || navigator.languages?.[0] || 'en-US'
       const languageCode = defaultBrowserLanguage.split('-')[0]
-      const validLanguage: Language = languageCode === 'fi' ? 'fi' : 'en'
-      effectiveLanguage = validLanguage
-
+      effectiveLanguage = languageCode === 'fi' ? 'fi' : 'en'
       setLanguage(effectiveLanguage)
     }
 
