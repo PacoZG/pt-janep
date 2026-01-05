@@ -235,7 +235,7 @@ const ContactSection: FC = () => {
 
                   <div className="flex items-center gap-2">
                     <a
-                      href={`https://www.instagram.com/ptbarbarella?igsh=bnB1cXpkMm9pMDVx`}
+                      href={'https://www.instagram.com/ptbarbarella'}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center gap-2 rounded-lg transition-colors hover:bg-gray-700"
